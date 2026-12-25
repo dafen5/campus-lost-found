@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2F6FED</color>
+    <color name="primary_dark">#1F4FC4</color>
+    <color name="primary_light">#EAF2FF</color>
+    <color name="accent">#F59E0B</color>
+
+    <color name="green">#2E9E5B</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="green_text">#1B7A45</color>
+    <color name="orange">#B45309</color>
+    <color name="orange_light">#FFF3E0</color>
+    <color name="red">#D64545</color>
+    <color name="red_light">#FDECEA</color>
+    <color name="red_text">#B91C1C</color>
+
+    <color name="page_bg">#F5F7FB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="header_sub">#DCE8FF</color>
+</resources>
